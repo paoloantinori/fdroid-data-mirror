@@ -2082,7 +2082,7 @@ Builds:
 
   - versionName: 1.19.2
     versionCode: 591
-    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
+    commit: 741285acca0a398717b55c0d20ea49fbc1b77825
     subdir: app
     sudo:
       - apt-get update
@@ -2121,7 +2121,7 @@ Builds:
 
   - versionName: 1.19.2
     versionCode: 592
-    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
+    commit: 741285acca0a398717b55c0d20ea49fbc1b77825
     subdir: app
     sudo:
       - apt-get update
@@ -2160,7 +2160,7 @@ Builds:
 
   - versionName: 1.19.2
     versionCode: 594
-    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
+    commit: 741285acca0a398717b55c0d20ea49fbc1b77825
     subdir: app
     sudo:
       - apt-get update
