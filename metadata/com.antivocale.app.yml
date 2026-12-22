@@ -2080,9 +2080,9 @@ Builds:
       - $$reproducible-apk-tools$$/zipalign.py --page-size 16 --pad-like-apksigner
         --replace unaligned.apk $$OUT$$
 
-  - versionName: 1.19.1
-    versionCode: 581
-    commit: f596d752c6b51a002cf223b5aa22cc636c493eed
+  - versionName: 1.19.2
+    versionCode: 591
+    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
     subdir: app
     sudo:
       - apt-get update
@@ -2119,9 +2119,9 @@ Builds:
       - $$reproducible-apk-tools$$/zipalign.py --page-size 16 --pad-like-apksigner
         --replace unaligned.apk $$OUT$$
 
-  - versionName: 1.19.1
-    versionCode: 582
-    commit: f596d752c6b51a002cf223b5aa22cc636c493eed
+  - versionName: 1.19.2
+    versionCode: 592
+    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
     subdir: app
     sudo:
       - apt-get update
@@ -2158,9 +2158,9 @@ Builds:
       - $$reproducible-apk-tools$$/zipalign.py --page-size 16 --pad-like-apksigner
         --replace unaligned.apk $$OUT$$
 
-  - versionName: 1.19.1
-    versionCode: 584
-    commit: f596d752c6b51a002cf223b5aa22cc636c493eed
+  - versionName: 1.19.2
+    versionCode: 594
+    commit: 57d440372db9a17b229362c5d60eed5f90a0d2ea
     subdir: app
     sudo:
       - apt-get update
@@ -2205,5 +2205,5 @@ VercodeOperation:
   - '%c * 10 + 1'
   - '%c * 10 + 2'
   - '%c * 10 + 4'
-CurrentVersion: 1.19.1
-CurrentVersionCode: 584
+CurrentVersion: 1.19.2
+CurrentVersionCode: 594
